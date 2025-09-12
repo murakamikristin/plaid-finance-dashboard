@@ -1,0 +1,29 @@
+transaction_id,date,merchant_name,amount,plaid_category,category,subcategory
+p4wy4kWvaaSemqWRJ7WPC9ByJMjNa5TpQz7xR,2025-08-17,,25.0,,Shopping,
+enEGnemLbbsyDzvo3ev9uj6rRgPnMXFr3mqwe,2025-08-17,Uber,5.4,,Transportation,Rideshare
+bnEGnPmZ88saJne1oRe5iDMlRbEA6zcm67R47,2025-08-16,Credit Card Payment,5850.0,,Transfer,
+gq9GqlmovvSa6vPwq3PRiEQG5xwk7muE75emz,2025-08-16,Zelle Transfer,1000.0,,Transfer,
+8XKdXy9gWWIR548lVp8WClNbzLaDVvuWJ8Plq,2025-08-15,,78.5,,Shopping,
+QyBdyP3l99fd6o9nQK9jCb43pM1AmjfwlDNdA,2025-08-15,United Airlines,-500.0,,Travel,Airfare
+ZR7ZRzmaddh1Zm9ny89otX1de73kGgie1GojA,2025-08-14,McDonald's,12.0,,Food & Dining,Fast Food
+MXqzXdKJEEI6XqMpJEMahDjyXlLZGacLR1joj,2025-08-14,Starbucks,4.33,,Food & Dining,Coffee Shops
+18Zq879QPPSdNpJQgGJaC1EAVJ87ZripPrnwA,2025-08-13,FUN,89.4,,Shopping,
+oaEGadwvxxio7l6b5z6RiJVjzeKnxNfoVbJlN,2025-08-12,,-4.22,,Income/Deposits,Refund
+EXepXlkJaaIKMymjglmqFVQaoRXdAqf45maK1,2025-08-02,United Airlines,500.0,,Travel,Airfare
+LXlrXxqJggID6lmLgJmdF9Ra6QXzjdTkWEAJZ,2025-07-31,Uber,6.33,,Transportation,Rideshare
+WnN7nqP3KKsGmRadzga1iDeK89Raj1c6Qjdm7,2025-07-28,,500.0,,Transfer,
+ndEGdx8vBBhx7gDb1oD5TBQP1qVNvpFAMQayb,2025-07-27,,2078.5,,Transfer,
+GXZgXKNJjjINpZPe6mPrsVk34B9j6rf67oVeP,2025-07-27,KFC,500.0,,Food & Dining,Fast Food
+AXNZXyBJqqI1M63awV3zt4dQDnMzPyF9x5bXE,2025-07-27,Venmo Payment,500.0,,Transfer,
+MANUAL-001,2025-8-10,AMZN Mktp US,34.65,,Shopping,Online
+MANUAL-002,2025-08-01,PG&E WEB ONLINE,50,,Bills & Utilities,Utilities
+MANUAL-003,2025-08-08,TRADER JOE’S #123,35.57,,Food & Dining,Groceries
+MANUAL-004,2025-07-20,*SQ SHELL GAS,29.57,,Transportation,Gas
+MANUAL-005,2025-07-30,Direct Deposit - PAYROLL,-1600,,Income/Deposits,Paycheck
+MANUAL-006,2025-08-02,AMC THEATRES CINEPLEX,10,,Entertainment,Movies
+MANUAL-007,2025-07-30,RENT PMT - ESSEX PROP,2000,,Housing,Rent
+MANUAL-008,2025-08-15,LYFT RIDE 8/23*,20,,Transportation,Rideshare
+MANUAL-009,2025-08-02,SAFEWAY STORE #1234,35,,Food & Dining,Groceries
+MANUAL-010,2025-08-12,*SQ PEETS COFFEE,12.39,,Food & Dining,Coffee Shops
+MANUAL-011,2025-07-27,Southwest Airlines,429.4,,Travel,Airfare
+MANUAL-012,2025-07-27,Marriott Hotel,350.87,,Travel,Hotel
