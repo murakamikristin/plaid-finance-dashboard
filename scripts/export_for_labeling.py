@@ -12,7 +12,7 @@ df['category'] = ''
 df['subcategory'] = ''
 
 # save dataframe to new csv file
-df.to_csv('transactions_to_label.csv', index = False)
+df.to_csv('data/transactions_to_label.csv', index = False)
 
 # close connection
 conn.close()

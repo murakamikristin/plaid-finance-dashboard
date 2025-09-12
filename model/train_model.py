@@ -12,7 +12,7 @@ import joblib
 print("Loading labeled data...")
 
 # load manually labeled data
-df = pd.read_csv('labeled_transactions.csv')
+df = pd.read_csv('data/labeled_transactions.csv')
 
 # drop rows without assigned category
 df.dropna(subset = ['category'], inplace = True)

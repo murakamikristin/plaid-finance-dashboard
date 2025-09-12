@@ -2,7 +2,7 @@ import sqlite3
 import pandas as pd
 
 # --- LOAD FINAL LABELED CSV ---
-df = pd.read_csv('labeled_transactions.csv')
+df = pd.read_csv('data/labeled_transactions.csv')
 print(f"Loaded {len(df)} final transactions from CSV.")
 
 # --- CONNECT TO DATABASE ---
