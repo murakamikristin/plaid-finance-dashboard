@@ -57,6 +57,39 @@ minimal_style = """
         box-shadow: 0 2px 4px rgba(0,0,0,0.05);
     }
 
+    st.PlotlyChart {
+        position: relative !important;
+    }
+
+    /* Customize Plotly ModeBar */
+    /* By default, make invisible & add fade in effect */
+    .modebar {
+        position: absolute !important;
+        top: 10pm !important;
+        right: 40px !important;
+        opacity: 0;
+        transition: opacity 0.3s ease-in-out !important}
+
+    /* When user hovers over chart container, make modebar visible */
+    .stPlotlyChart:hover .modebar {
+        opacity: 1 !important;
+    }
+
+    /* Style ModeBar */
+    .modebar-group {
+        background-color: white !important;
+        border: 1px solid #E0E0E0 !important;
+        border-radius: 8px !important;
+        height: 34px !important;
+        line-height: 34px important!;
+        box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+
+    /* Style ModeBar Icons */
+    .modebar-btn path {
+        fill: #6E6E6E !important;
+    }
+
 </style>
 """
 st.markdown(minimal_style, unsafe_allow_html = True)
@@ -248,9 +281,10 @@ with tab1:
             showlegend = False,
             paper_bgcolor = 'rgba(0,0,0,0)',
             plot_bgcolor = 'rgba(0,0,0,0)',
-            margin = dict(l=20, r=20, t=60, b=20),
+            margin = dict(l=20, r=50, t=60, b=20),
             modebar = dict(),
         )
+
         st.plotly_chart(fig, use_container_width = True)
 
         # create custom legend
@@ -262,7 +296,7 @@ with tab1:
                         )
         with col2:
             st.markdown(f'<div style="display: flex; align-items: center;">'
-                        f'<div style="width: 20px; height: 2px; background-color: transparent; border-style: dashed gray; margin-right: 10px;"></div>'
+                        f'<div style="width: 20px; height: 0; border-top: 2px dashed gray; margin-right:10px;"></div>'
                         f'<span>Budget</span></div>', 
                         unsafe_allow_html = True
                         )
